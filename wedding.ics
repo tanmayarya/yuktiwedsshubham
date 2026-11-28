@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Yukti & Shubham Wedding//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:yukti-weds-shubham-20261212@invite
+DTSTAMP:20261128T000000Z
+DTSTART;TZID=Asia/Kolkata:20261212T160000
+DTEND;TZID=Asia/Kolkata:20261212T235900
+SUMMARY:Yukti & Shubham Wedding
+DESCRIPTION:Wedding — The Big Day. Baraat Swagat: 4 PM. Followed by Reception at 8 PM. #YUKTIkiSHUBHbeginning
+LOCATION:Bellanta Hotel (Oakwood), Rajokri, NH-8, Delhi-Gurugram Expy Service Lane, New Delhi
+END:VEVENT
+END:VCALENDAR
